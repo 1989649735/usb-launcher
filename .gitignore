@@ -1,0 +1,16 @@
+# 本地隔离环境：工具链、依赖缓存、编译产物、临时文件与 gh 配置
+/.env/
+
+# Rust 构建输出（若未重定向 CARGO_TARGET_DIR）
+/target/
+
+# 发布产物与日志
+/dist/
+*.log
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
