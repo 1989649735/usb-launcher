@@ -56,6 +56,13 @@ Cargo.lock      锁定依赖版本
 - 不提供任何写入、删除、重命名或格式化 U 盘的操作。
 - 隐藏或系统属性的文件夹/文件不会进入列表。
 
+## 版本管理
+
+- 版本号遵循 [语义化版本 2.0.0](https://semver.org/lang/zh-CN/)：`MAJOR.MINOR.PATCH`。`0.y.z` 为初始开发阶段：`MINOR` 递增表示新增或变更功能（可能含不兼容调整），`PATCH` 递增表示缺陷修复。
+- 唯一版本来源：`Cargo.toml` 的 `package.version`，发布时与 `CHANGELOG.md` 同步更新。
+- Git 标签：`vMAJOR.MINOR.PATCH`（annotated tag，如 `v0.1.0`），与 GitHub Release 及其中附带的 `usb-launcher-vX.Y.Z-windows-x64.exe` 一致。
+- 变更记录见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## Roadmap
 
 - 桌面磁贴扫描并启动 U 盘内的便携应用（`TileAction::PortableApp` 已预留）。
